@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Laptop X", "price": 29900, "stock": 12 },
+  { "id": 2, "name": "Gaming Mouse", "price": 1200, "stock": 50 },
+  { "id": 3, "name": "Mechanical Keyboard", "price": 3500, "stock": 8 },
+  { "id": 4, "name": "Monitor 27\"", "price": 8900, "stock": 0 }
+]

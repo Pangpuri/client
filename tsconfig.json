@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",                  // ใช้ฟีเจอร์ JS ล่าสุด
+    "useDefineForClassFields": true,     // รองรับ class fields แบบใหม่
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], // ใช้ library DOM + ESNext
+    "allowJs": false,                    // ไม่อนุญาตไฟล์ .js
+    "skipLibCheck": true,                // ข้ามการเช็ค type ของ lib
+    "esModuleInterop": true,             // import/export ให้ทำงานง่ายขึ้น
+    "allowSyntheticDefaultImports": true,// ให้ import default จาก commonJS ได้
+    "strict": true,                      // เปิด strict mode
+    "forceConsistentCasingInFileNames": true, // บังคับชื่อไฟล์ให้ตรง case
+    "module": "ESNext",                  // ใช้ module ESNext
+    "moduleResolution": "Node",          // resolve module แบบ Node.js
+    "resolveJsonModule": true,           // import .json ได้
+    "isolatedModules": true,             // ให้แต่ละไฟล์แยกกัน compile ได้
+    "noEmit": true,                      // ไม่ต้อง emit JS (Vite จะจัดการเอง)
+    "jsx": "react-jsx"                   // ใช้ JSX แบบ React 17+
+  },
+  "include": ["src"]                     // รวมไฟล์ src ทั้งหมด
+}
